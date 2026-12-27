@@ -1,0 +1,82 @@
+{
+  "slug": "umh8273",
+  "name": "umh8273",
+  "tagline": "Prehabilitación, anestesia y preparación perioperatoria (UMH 8273)",
+  "description": "Ocho laboratorios de medicina perioperatoria (marcha de 6 minutos, anemia y hierro, cribado nutricional NRS-2002, ayuno y carga de hidratos, náuseas y vómitos con la escala de Apfel, fluidoterapia, equivalentes de morfina y auditoría de ERAS con el CCI), un constructor de la ruta ERAS, un espacio para preparar casos clínicos y un test sin penalización, para la asignatura 8273 del Máster Universitario en Investigación Clínica y Quirúrgica (UMH).",
+  "eyebrow": "UMH 8273 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "Preparar al paciente *antes, durante y después*",
+  "lede": "Ocho laboratorios, la ruta ERAS, tus casos clínicos y un test.",
+  "logo_icon": "route",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "casos.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh8273 · Prehabilitation, anaesthesia and perioperative preparation"
+    },
+    "pt": {
+      "title": "umh8273 · Pré-habilitação, anestesia e preparação perioperatória"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    },
+    {
+      "name": "Luis Sánchez Guillén",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Antonio Arroyo Sebastián",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0003-0157-5175"
+    },
+    {
+      "name": "Leticia Soriano Irigaray",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-1469-1178"
+    },
+    {
+      "name": "Francisco López Rodríguez-Arias",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Laura Irene Armañanzas Ruiz",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ana María Pérez Carbonell",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8273)"
+    },
+    {
+      "name": "José Luis Muñoz Rodes",
+      "affiliation": "Profesorado externo de la asignatura (UMH 8273)"
+    }
+  ],
+  "version": "0.9.0"
+}
